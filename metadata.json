@@ -1,0 +1,6 @@
+{
+  "name": "Toyota AutoDoctor",
+  "description": "ระบบวิเคราะห์อาการเสียและรหัส OBD-2 สำหรับรถยนต์ Toyota (Toyota Car Diagnostic Tool)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
